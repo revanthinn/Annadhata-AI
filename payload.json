@@ -1,0 +1,11 @@
+{
+  "farm": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "soil_type": "loam",
+    "area": 10,
+    "crop_type": "wheat",
+    "season": "spring",
+    "latitude": 17.3850,
+    "longitude": 78.4867
+  }
+}
